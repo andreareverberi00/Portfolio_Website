@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" fill="none">
+  <defs>
+    <linearGradient id="sky" x2="1200" y2="675" gradientUnits="userSpaceOnUse"><stop stop-color="#24134b"/><stop offset="1" stop-color="#0b0c1a"/></linearGradient>
+    <linearGradient id="launch" x2="1" y2="1"><stop stop-color="#ffcf5a"/><stop offset="1" stop-color="#ff5a1f"/></linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" stroke="#a78bfa" stroke-opacity=".08"/></pattern>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h1200v675H0z"/>
+  <path fill="url(#grid)" d="M0 0h1200v675H0z"/>
+  <circle cx="936" cy="282" r="190" fill="#7c3aed" opacity=".1"/>
+  <path d="M665 502Q770 100 1010 270" stroke="#ffcf5a" stroke-width="5" stroke-linecap="round" stroke-dasharray="5 20" opacity=".65"/>
+  <g transform="translate(940 215) rotate(18)">
+    <path d="M0-32v-20" stroke="#c4b5fd" stroke-width="7"/><circle cy="-58" r="9" fill="#ff5a1f"/>
+    <rect x="-54" y="-32" width="108" height="76" rx="22" fill="#e2e8f0"/>
+    <rect x="-42" y="-19" width="84" height="44" rx="14" fill="#17132e"/>
+    <circle cx="-18" cy="2" r="8" fill="#39ff88"/><circle cx="18" cy="2" r="8" fill="#39ff88"/>
+    <path d="M-30 47v18m60-18v18M-62-4h-12m136 0h12" stroke="#a78bfa" stroke-width="13" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(677 502)">
+    <path d="m-24-12 66-116 44 26-66 116" fill="url(#launch)"/>
+    <ellipse cx="64" cy="-116" rx="26" ry="12" transform="rotate(30 64 -116)" fill="#ffcf5a"/>
+    <circle r="49" fill="#7c3aed"/><circle r="23" fill="#c4b5fd"/>
+    <path d="M-70 55H70" stroke="#c4b5fd" stroke-width="14" stroke-linecap="round"/>
+  </g>
+  <g fill="#ff5a1f"><path d="m1070 405-28 32h17v34h22v-34h17z"/><path d="m804 337-20 24h12v24h16v-24h12z"/></g>
+  <path d="M0 590h1200" stroke="#a78bfa" stroke-opacity=".25" stroke-width="2"/>
+  <text x="88" y="235" fill="#c4b5fd" font-family="system-ui,sans-serif" font-size="18" font-weight="700" letter-spacing="6">DAILY REDDIT GAME</text>
+  <text x="80" y="325" fill="white" font-family="system-ui,sans-serif" font-size="78" font-weight="900">KARMA</text>
+  <text x="80" y="410" fill="#ff5a1f" font-family="system-ui,sans-serif" font-size="78" font-weight="900">CANNON</text>
+  <text x="88" y="466" fill="#c4b5fd" font-family="system-ui,sans-serif" font-size="23">3 SHOTS. ONE DAILY MAP.</text>
+</svg>

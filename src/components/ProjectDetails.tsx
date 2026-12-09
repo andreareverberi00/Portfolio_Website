@@ -149,7 +149,7 @@ export default function ProjectDetails() {
                 <p className="text-gray-300 mb-4">
                   {project.steamAppId
                     ? (language === "it" ? "Scarica il gioco completo o prova la demo dalla pagina ufficiale." : "Download the full game or try the demo from the official store page.")
-                    : projectDetails.playableDescription}
+                    : project.demoNotice || projectDetails.playableDescription}
                 </p>
                 <motion.a
                   whileHover={{ scale: 1.02 }}
@@ -160,7 +160,7 @@ export default function ProjectDetails() {
                   className="inline-flex items-center gap-2 rounded-full bg-white/90 px-4 py-2 text-sm font-semibold text-slate-900"
                 >
                   {project.steamAppId ? <Download size={18} /> : <PlayCircle size={18} />}
-                  {project.steamAppId ? "Download on Steam" : projectDetails.playableCta}
+                  {project.steamAppId ? "Download on Steam" : project.demoCta || projectDetails.playableCta}
                 </motion.a>
               </div>
             )}

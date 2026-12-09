@@ -7,6 +7,8 @@ export interface MarkdownProject {
   description: string;
   image: string;
   demoUrl?: string;
+  demoNotice?: string;
+  demoCta?: string;
   steamAppId?: string;
   tags: string[];
   details: {
@@ -42,6 +44,8 @@ export function getProjects(): MarkdownProject[] {
       description: data.description || '',
       image: data.image || '',
       demoUrl: data.demoUrl,
+      demoNotice: data.demoNotice,
+      demoCta: data.demoCta,
       steamAppId: data.steamAppId ? String(data.steamAppId) : undefined,
       tags: data.tags || [],
       details: {
