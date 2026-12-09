@@ -4,6 +4,7 @@ import { Menu, X } from "lucide-react";
 import { useNavigate, useLocation } from "react-router-dom";
 import { useSectionNavigation } from "../hooks/useSectionNavigation";
 import LanguageToggle from "./LanguageToggle";
+import DailyGamesMenu from "./DailyGamesMenu";
 import { useLanguage } from "../context/LanguageContext";
 
 export default function Navigation() {
@@ -86,6 +87,7 @@ export default function Navigation() {
                 {link.label}
               </button>
             ))}
+            <DailyGamesMenu />
             <motion.button
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.97 }}
@@ -167,6 +169,7 @@ export default function Navigation() {
                       {link.label}
                     </motion.button>
                   ))}
+                  <DailyGamesMenu mobile onNavigate={() => setIsMenuOpen(false)} />
                   <motion.button
                     initial={{ y: 20, opacity: 0 }}
                     animate={{ y: 0, opacity: 1 }}
