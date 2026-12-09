@@ -1,0 +1,2 @@
+# Preserve the standalone game exactly as supplied, including line endings.
+public/projects/karma-cannon/index.html -text

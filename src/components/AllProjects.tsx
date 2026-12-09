@@ -83,12 +83,27 @@ export default function AllProjects() {
                 <h3 className="text-3xl font-semibold text-white">{project.title}</h3>
                 <p className="text-gray-300">{project.description}</p>
                 <div className="flex flex-wrap gap-2">
-                  {project.tags.slice(0, 3).map((tag) => (
+                  {(project.demoNotice ? project.tags : project.tags.slice(0, 3)).map((tag) => (
                     <span key={tag} className="rounded-full bg-white/10 px-3 py-1 text-xs uppercase tracking-[0.3em]">
                       {tag}
                     </span>
                   ))}
                 </div>
+                {project.demoNotice && project.demoUrl && (
+                  <div className="space-y-3">
+                    <p className="text-sm text-gray-400">{project.demoNotice}</p>
+                    <a
+                      href={project.demoUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      onClick={(event) => event.stopPropagation()}
+                      className="inline-flex items-center gap-2 rounded-full bg-violet-600 px-5 py-2 text-sm font-semibold text-white hover:bg-violet-700 transition-colors"
+                    >
+                      {project.demoCta || projectsCopy.caseStudyLabel}
+                      <ArrowUpRight size={16} />
+                    </a>
+                  </div>
+                )}
               </div>
             </motion.article>
           ))}

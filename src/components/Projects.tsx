@@ -84,7 +84,7 @@ export default function Projects() {
               <p className="text-gray-400 line-clamp-3 leading-relaxed text-sm">{project.description}</p>
 
               <div className="flex flex-wrap gap-2 pt-2">
-                {project.tags.slice(0, 3).map((tag) => (
+                {(project.demoNotice ? project.tags : project.tags.slice(0, 3)).map((tag) => (
                   <span
                     key={tag}
                     className="text-[10px] uppercase tracking-[0.1em] rounded-full border border-white/10 bg-white/5 px-3 py-1 text-gray-400 group-hover:border-violet-500/30 group-hover:text-violet-200 transition-colors duration-300"
@@ -93,6 +93,21 @@ export default function Projects() {
                   </span>
                 ))}
               </div>
+              {project.demoNotice && project.demoUrl && (
+                <div className="space-y-3">
+                  <p className="text-sm text-gray-400">{project.demoNotice}</p>
+                  <a
+                    href={project.demoUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    onClick={(event) => event.stopPropagation()}
+                    className="inline-flex items-center gap-2 rounded-full bg-violet-600 px-5 py-2 text-sm font-semibold text-white hover:bg-violet-700 transition-colors"
+                  >
+                    {project.demoCta || projectCopy.caseStudyLabel}
+                    <ArrowUpRight size={16} />
+                  </a>
+                </div>
+              )}
             </div>
           </motion.article>
         ))}

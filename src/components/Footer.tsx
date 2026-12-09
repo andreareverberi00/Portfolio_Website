@@ -84,6 +84,9 @@ export default function Footer() {
                   {link.label}
                 </Link>
               ))}
+              <Link to="/techtimeline" className="hover:text-white transition-colors">
+                Tech Timeline
+              </Link>
             </div>
           </div>
 

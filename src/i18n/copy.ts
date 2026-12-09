@@ -13,9 +13,9 @@ export const translations = {
         { id: "contact", label: "Contact" }
       ],
       secondaryLinks: [
-        { to: "/projects", label: "All Projects" },
-        { to: "/techtimeline", label: "Tech Timeline" }
+        { to: "/projects", label: "All Projects" }
       ],
+      dailyGames: "Daily Games",
       cta: "Let's talk"
     },
     hero: {
@@ -230,9 +230,9 @@ export const translations = {
         { id: "contact", label: "Contatti" }
       ],
       secondaryLinks: [
-        { to: "/projects", label: "Tutti i progetti" },
-        { to: "/techtimeline", label: "Tech Timeline" }
+        { to: "/projects", label: "Tutti i progetti" }
       ],
+      dailyGames: "Daily Games",
       cta: "Parliamone"
     },
     hero: {
